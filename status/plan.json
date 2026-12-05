@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "generated": "2026-12-05T22:19:00Z",
+ "mode": "full",
+ "products": {
+  "fields-navy": {
+   "tile_key": "sstnavy20261204T12v20261206T00-sssnavy20261204T12v20261206T00"
+  },
+  "ice-navy": {
+   "tile_key": "sicnavy20261204T12v20261206T00-sitnavy20261204T12v20261206T00"
+  },
+  "temp30-navy": {
+   "tile_key": "temp30navy20261204T12v20261206T00"
+  },
+  "ohc-navy": {
+   "tile_key": "ohcnavy20261204T12v20261206T00"
+  }
+ }
+}

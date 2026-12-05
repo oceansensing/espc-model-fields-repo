@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "product": "temp30-navy",
+ "title": "Navy ESPC temperature at 30 m",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T22:19:16Z",
+ "updated": "2026-12-05T22:10:31Z",
+ "hour": "2026-12-06T00:00:00Z",
+ "modelRun": "2026-12-04T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2026-12-06T00:00:00Z"
+ ],
+ "files": {
+  "temp30-navy-antarctic.json": {
+   "bytes": 1978909
+  },
+  "temp30-navy-arctic.json": {
+   "bytes": 2727810
+  },
+  "temp30-navy-atlantic.json": {
+   "bytes": 872657
+  },
+  "temp30-navy.json": {
+   "bytes": 325492,
+   "sha256": "cf5dc5ee9dfbb50abdac7d27be3875b6d90aacf134f2ec71694ae9f6abedf7e6"
+  }
+ },
+ "tiles": {
+  "tiles-temp30-navy": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
