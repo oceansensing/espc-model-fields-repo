@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T19:19:39Z",
+ "mode": "full",
+ "fates": {
+  "fields-navy": "fresh",
+  "ice-navy": "fresh",
+  "ssh-navy": "fresh",
+  "temp30-navy": "fresh",
+  "ohc-navy": "fresh"
+ },
+ "reasons": {},
+ "built": {
+  "field-tiles": false
+ },
+ "withheld": {
+  "fields-navy": {},
+  "ice-navy": {},
+  "temp30-navy": {},
+  "ohc-navy": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "fields-navy": "sstnavy20261211T12v20261212T21-sssnavy20261211T12v20261212T21",
+  "ice-navy": "sicnavy20261211T12v20261212T21-sitnavy20261211T12v20261212T21",
+  "temp30-navy": "temp30navy20261211T12v20261212T21",
+  "ohc-navy": "ohcnavy20261211T12v20261212T18"
+ }
+}

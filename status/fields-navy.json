@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "product": "fields-navy",
+ "title": "Navy ESPC temperature and salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T19:19:39Z",
+ "updated": "2026-12-12T18:48:52Z",
+ "hour": "2026-12-12T21:00:00Z",
+ "modelRun": "2026-12-11T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2026-12-12T21:00:00Z"
+ ],
+ "files": {
+  "sss-navy-antarctic.json": {
+   "bytes": 2126455
+  },
+  "sss-navy-arctic.json": {
+   "bytes": 2821743
+  },
+  "sss-navy-atlantic.json": {
+   "bytes": 884114
+  },
+  "sss-navy.json": {
+   "bytes": 334368,
+   "sha256": "1956d18009536941986f85b1841581bfe338a7eee691f4ff085399f8c12f9a6d"
+  },
+  "sst-navy-antarctic.json": {
+   "bytes": 1959948
+  },
+  "sst-navy-arctic.json": {
+   "bytes": 2730261
+  },
+  "sst-navy-atlantic.json": {
+   "bytes": 871862
+  },
+  "sst-navy.json": {
+   "bytes": 325343,
+   "sha256": "7c4338cc426dbc14bdfee544be272f0c49433126c64d9c5208bf974be7392627"
+  }
+ },
+ "tiles": {
+  "tiles-sss-navy": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-sst-navy": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
