@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "product": "ohc-navy",
+ "title": "Navy ESPC ocean heat content",
+ "fate": "held",
+ "reason": "step fields timed out after 30 min",
+ "checked": "2026-12-19T15:38:39Z",
+ "updated": "2026-12-19T15:11:44Z",
+ "hour": "2026-12-19T12:00:00Z",
+ "modelRun": "2026-12-18T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2026-12-19T12:00:00Z"
+ ],
+ "files": {
+  "ohc-navy-atlantic.json": {
+   "bytes": 3498312
+  },
+  "ohc-navy-indian.json": {
+   "bytes": 1046376
+  },
+  "ohc-navy-pacific.json": {
+   "bytes": 2993516
+  },
+  "ohc-navy.json": {
+   "bytes": 333827,
+   "sha256": "b71efdfad45b003500cbfe4ae272a5d70261b904e1a90eeef46a24f3d6314681"
+  }
+ },
+ "tiles": {
+  "tiles-ohc-navy": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
