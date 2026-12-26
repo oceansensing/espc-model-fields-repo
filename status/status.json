@@ -1,0 +1,121 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T20:20:14Z",
+ "mode": "full",
+ "run": {
+  "id": "52003023952",
+  "url": "https://github.com/oceansensing/espc-model-fields-repo/actions/runs/52003023952"
+ },
+ "schedule": {
+  "crons": [
+   "17,37,57 * * * *",
+   "22 0,3,6,9,12,15,18,21 * * *"
+  ],
+  "longestGapHours": 0.33
+ },
+ "products": {
+  "fields-navy": {
+   "title": "Navy ESPC temperature and salinity",
+   "roots": [
+    "sst-navy.json",
+    "sss-navy.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:20:14Z",
+   "updated": "2026-12-26T20:05:26Z",
+   "hour": "2026-12-26T21:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.66,
+   "nearestOffsetHours": -0.66
+  },
+  "ice-navy": {
+   "title": "Navy ESPC sea ice concentration and thickness",
+   "roots": [
+    "sic-navy.json",
+    "sit-navy.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:20:14Z",
+   "updated": "2026-12-26T20:05:26Z",
+   "hour": "2026-12-26T21:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.66,
+   "nearestOffsetHours": -0.66
+  },
+  "ssh-navy": {
+   "title": "Navy ESPC sea surface height",
+   "roots": [
+    "ssh-navy.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:20:14Z",
+   "updated": "2026-12-26T20:05:26Z",
+   "hour": "2026-12-26T21:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.66,
+   "nearestOffsetHours": -0.66
+  },
+  "temp30-navy": {
+   "title": "Navy ESPC temperature at 30 m",
+   "roots": [
+    "temp30-navy.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:20:14Z",
+   "updated": "2026-12-26T20:05:26Z",
+   "hour": "2026-12-26T21:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.66,
+   "nearestOffsetHours": -0.66
+  },
+  "ohc-navy": {
+   "title": "Navy ESPC ocean heat content",
+   "roots": [
+    "ohc-navy.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:20:14Z",
+   "updated": "2026-12-26T19:20:22Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.34,
+   "nearestOffsetHours": 2.34
+  }
+ }
+}

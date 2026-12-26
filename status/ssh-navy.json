@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "ssh-navy",
+ "title": "Navy ESPC sea surface height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T20:20:14Z",
+ "began": "2026-12-26T20:20:02Z",
+ "updated": "2026-12-26T20:05:26Z",
+ "hour": "2026-12-26T21:00:00Z",
+ "modelRun": "2026-12-25T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2026-12-26T21:00:00Z"
+ ],
+ "files": {
+  "ssh-navy-antarctic.json": {
+   "bytes": 2122658
+  },
+  "ssh-navy-arctic.json": {
+   "bytes": 2768359
+  },
+  "ssh-navy-atlantic.json": {
+   "bytes": 836908
+  },
+  "ssh-navy.json": {
+   "bytes": 314025,
+   "sha256": "a802294003166f01d369b478d8749d53fd041303ae2f367e7bf17b49b41b95dc"
+  }
+ }
+}
