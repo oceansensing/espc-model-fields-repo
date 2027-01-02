@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "product": "ice-navy",
+ "title": "Navy ESPC sea ice concentration and thickness",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T14:59:23Z",
+ "began": "2027-01-02T14:59:18Z",
+ "updated": "2027-01-02T13:57:04Z",
+ "hour": "2027-01-02T15:00:00Z",
+ "modelRun": "2027-01-01T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2027-01-02T15:00:00Z"
+ ],
+ "files": {
+  "sic-navy-antarctic.json": {
+   "bytes": 1823730
+  },
+  "sic-navy-arctic.json": {
+   "bytes": 2491841
+  },
+  "sic-navy.json": {
+   "bytes": 287994,
+   "sha256": "152bb4eda3c72d507e8f9b61601fc5a5e5491684454c08c43e678ec377933d6b"
+  },
+  "sit-navy-antarctic.json": {
+   "bytes": 2062984
+  },
+  "sit-navy-arctic.json": {
+   "bytes": 2588132
+  },
+  "sit-navy.json": {
+   "bytes": 325831,
+   "sha256": "3803fe83024852048576707f6b3a800f9b231f24239bc6aa5af54ddae4c6e97f"
+  }
+ },
+ "tiles": {
+  "tiles-sic-navy": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-sit-navy": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
